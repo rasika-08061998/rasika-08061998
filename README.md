@@ -89,14 +89,4 @@ Developer → GitHub → GitHub Actions
 
 ---
 
-## 📫 Connect With Me
-
-LinkedIn  
-https://linkedin.com/in/rasika-deshmukh98
-
-Email  
-deshmukhrasika@outlook.com
-
----
-
 ⭐ If you find my projects helpful, feel free to explore the repositories and give them a star on GitHub.
